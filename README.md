@@ -8,6 +8,8 @@
 
 *AI plans. Code verifies. Humans stay in control.*
 
+`Authorized use` · `Non-destructive` · `Evidence-backed findings` · `CWE · OWASP · CVSS` · `Runs offline`
+
 </div>
 
 ---
